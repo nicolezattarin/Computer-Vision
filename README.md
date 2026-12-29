@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover: a camera lens and three processed versions of the same landscape" width="100%" />
+</p>
+
 # Computer Vision algorithms
 
 We provide the solution to different Computer Vision problems solved with OpenCV. Since this repository is realized following the path of the [Computer Vision course](https://didattica.unipd.it/off/2020/LM/IN/IN2371/004PD/INP9087844/N0) @ University of Padua, the algorithms proposed go from a basic "getting started" with OpenCV to more advanced examples.
@@ -26,9 +30,9 @@ An example running the code with `./main roma.jpeg 50 50 50`:
 
 ### Histogram equalization
 
-In [histogram_equalization](https://github.com/nicolezattarin/Computer-Vision/tree/main/histogram_equalization) we implement a histogram equalization algorithm in RGB and BGR2HSV color spaces.
+In [histogram_equalization](histogram_qualization) we implement a histogram equalization algorithm in RGB and BGR2HSV color spaces.
 
-Given an image, the program computes the histogram of each channel of the image, in order to and apply equalization to the three channels independently in the case of RGB and to the last channel for what concerns BGR2HSV.
+Given an image, the program computes the histogram of each channel of the image, in order to apply equalization to the three channels independently in the case of RGB and to the last channel for what concerns BGR2HSV.
 We plot the histograms of the original image, the equalized image and save the result in a new folder.
 
 An example follows: original photo, RGB equalization  HSV equalization 
@@ -53,9 +57,9 @@ An example of interface follows:
 
 
 ### Edge, Line and Circle detection
-In [edge detection](https://github.com/nicolezattarin/Computer-Vision/tree/main/edge_detection) we test the Canny edge detector, the Hough transform for lines detection and the Hough circles detector. In particular we provide the capability to tune the parameters of the Canny edge detector, once these are fixed we can use the outcome of Canny to detect lines and circles.
+In [edge detection](https://github.com/nicolezattarin/Computer-Vision/tree/main/edge_detection) we test the Canny edge detector, the Hough transform for line detection and the Hough circles detector. In particular we provide the capability to tune the parameters of the Canny edge detector, once these are fixed we can use the outcome of Canny to detect lines and circles.
 
-An example of ouput follows:
+An example of output follows:
 <p float="center">
 <img src="edge_detection/images/road2.png" width="400" />
 <img src="edge_detection/results/edgeMap_road2.png" width="400" /></p>
