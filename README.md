@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: a camera lens and three processed versions of the same landscape" width="100%" />
+  <img src="assets/cover.png" alt="Edge map of a road in black lines on white, with the detected lane filled in red" width="100%" />
 </p>
 
 # Computer Vision algorithms
